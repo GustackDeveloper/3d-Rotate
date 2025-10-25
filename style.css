@@ -73,7 +73,7 @@ header .author img{
         var(--url) var(--center, center) 0,
         url(images/mockup.png);
     background-size: auto 100%;
-    width: 280px;
+    width: 240px;
     aspect-ratio: 2 / 4;
     background-blend-mode: multiply;
     transition: 0.8s;
@@ -88,7 +88,7 @@ header .author img{
 }
 .product:hover .soda:nth-child(2){
     opacity: 1;
-    --center: 700px;
+    --center: 600px;
 }
 .product:hover .soda:nth-child(1){
     opacity: 0;
